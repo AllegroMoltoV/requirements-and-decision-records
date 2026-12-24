@@ -24,9 +24,13 @@ In meetings, a suggestion often turns into "what we decided" without anyone deci
 6. Name people as the project glossary (default `docs/terms.md`) names them. If there is no glossary entry, ask for an approved name. Do not take a name from git config or the environment.
 7. Store the decisions where the next session will read them. Use the project decision register (default `docs/decisions.md`) or the authoritative task in a tracker. Give each decision a stable ID. Check dates or observable events on resumption and before dependent work. When due, ask the owner. Link the approved outcome to the previous entry and update the current specification.
 
+## Asking for a decision
+
+Check available evidence first. Ask only for a choice that affects the work. Explain the main tradeoff, options and recommendation. Resolve the underlying choice before asking about details that depend on it. Record who proposed the option separately from who accepted or declined it. Silence leaves approval pending. Continue only independent, authorized work.
+
 ## Revisiting decisions
 
-A Confirmed decision holds only while its premises hold. If a new fact breaks a premise, say which premise broke and what the evidence is, and propose a review. Do not silently keep following the old decision, and do not reopen a settled decision without a new fact.
+A Confirmed decision holds only while its premises hold. If a new fact breaks a premise, say which premise broke and what the evidence is, and propose a review. Do not silently keep following the old decision, and do not reopen a settled decision without a new fact. If you supplied incorrect evidence, correct it, identify affected decisions and ask the owner to reconfirm those decisions only.
 
 ## Output
 
